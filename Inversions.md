@@ -8,7 +8,6 @@ nodes, but graph construction should place the majority of individuals on the
 plus strand.
 
 ![](images/Sequence3_inversion.png)
-
 ![](images/image7.png)
 
 
@@ -24,5 +23,6 @@ is interpreted as reverse complement. The node AATTA would be TAATT in the
 inverted individuals. In this example, we show an inversion (TTAG) nested inside
 a larger inversion (center 3 Components) in order to show how Schematics handle
 complex topology in many individuals.
+
 
 ### [Next: Allele Frequency Histogram](Allele-Frequency-Histogram)
