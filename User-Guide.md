@@ -1,7 +1,5 @@
 # Tutorial: Getting Started Using Pantograph
 
-Welcome to Pantograph Genome Browser.
-
 ## Quick Start
 
 If you already have familiarity with graph genomes, there’s just 6 things you
@@ -163,13 +161,11 @@ plus strand.
 ![](images/image7.png)
 
 
-Figure: Top: A best effort MSA of the same 5 sequences with two nested
-inversions.
-
-MSA’s are not ideal for showing inversions (underlined) and it’s impossible to
+**Figure:** *Top: A best effort MSA of the same 5 sequences with two nested
+inversions. MSA’s are not ideal for showing inversions (underlined) and it’s impossible to
 use a pure linear ordering to place the flipped pink and yellow sequences in
 inverted positions. Bottom: Inversions are red rows in the inverted individuals
-that run the length of a Component. 
+that run the length of a Component.* 
 
 Insertions can be inverted although the
 upstream is still on the left and downstream on the right, the sequence content
@@ -189,7 +185,7 @@ represents how many paths the edge has.
 
 ![](images/image24.png)
 
-Figure: Allele Histogram on real data from B1phi1 Viral pangenome
+**Figure:** *Allele Histogram from B1phi1 Viral pangenome.*
 
 
 ### Bin Size as Zoom Level
@@ -207,26 +203,25 @@ sequences are shown on the top of Pangenome Sequence. You can see the entire
 nucleotide sequence, but it usually won’t fit on the screen. Zooming out is done
 by selecting a larger bin width. 
 
-For example. the image below is set to 4
-nucleotides per column. Nucleotide will not be shown but a wider range of
-Pangenome Sequence is visible in the browser. 
+For example, the image below is set to 4
+nucleotides per column. Nucleotides will not be shown but a wider range of
+the pangenome is visible in the browser. 
 
+Notice that short variants tend to be
+compressed as the bin width becomes wider. So, you can focus on larger
+rearrangements when you set larger bin width. 
 If there are links across a
 component, component_segmentation bundles all links in the component and moves
 them to the start or end of the component. 
 
-Notice that short variants tend to be
-compressed as the bin width becomes wider. So, you can focus on larger
-rearrangements when you set larger bin width.
-
 
 ![](images/image2.png)
 
-Figure: SARS-CoV-b data with bin width = 1
+**Figure: SARS-CoV-b data with bin width = 1**
 
 ![](images/image22.png)
 
-Figure: SARS-CoV-b data with bin width = 4
+**Figure: SARS-CoV-b data with bin width = 4**
 
 
 ### Example of SARS and SARS-CoV2
