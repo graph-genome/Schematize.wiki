@@ -35,8 +35,9 @@ Let’s start with the familiar territory of Multiple Sequence Alignments (MSA).
 
 In a Pangenome Matrix (Matrix), each variant has its own column and is shown as either present or absent in each individual. In this representation of the multiple sequences, SNPs, insertions, and deletions are all represented in the same way. This allows you to read off the sequence of any individual by reading the top “Pangenome Sequence” and skipping nucleotides that are not present for that individual. 
 
-![](images/image25.png)
+![](images/image13.png)
 
+![](images/image25.png)
 
 
 ### Links to join Components 
@@ -48,7 +49,9 @@ In order to clearly show which Link applies to which individual, we introduce �
 ![](images/image27.png)
 
 
-Structure Variant Only View: Each box is one Component. Adjacent Components are connected by black Links. Alternative Links are structural variants shown in various colors. Links can be decorated with an allele frequency based on the number of individuals that share the structural variant.
+Structure Variant Only View: Each box is one Component. 
+
+Adjacent Components are connected by black Links. Alternative Links are structural variants shown in various colors. Links can be decorated with an allele frequency based on the number of individuals that share the structural variant.
 
 The Matrix containing sequence can be hidden using “Show Rearrangements Only” view, in which sequence information is hidden in favor of showing the frequency of different structural variants within the pangenome. The browser has two affordances for following a particular individual. The user can hover over an individual to highlight the entire path of that individual. Links show non-linear connections between two components. Sometimes the end of the Link corresponds to a component outside the viewport. Clicking on a Link can be used to jump the genome browser to the other side of the Link when the corresponding Component is outside the viewport. 
 
@@ -60,7 +63,9 @@ The Matrix containing sequence can be hidden using “Show Rearrangements Only�
 
 ![](images/image4.png)
 
-Schematic Layout for Graph Genomes. Top: The Five aligned sequences that were used to generate the Graph with color coded components. Bottom: Schematic showing all information available inside of a graph genome: SNPs, indels, structural rearrangements, and copy number variation. The last row of GGTT is colored more darkly because of the two traversals of the same Component.
+Schematic Layout for Graph Genomes. 
+
+Top: The Five aligned sequences that were used to generate the Graph with color coded components. Bottom: Schematic showing all information available inside of a graph genome: SNPs, indels, structural rearrangements, and copy number variation. The last row of GGTT is colored more darkly because of the two traversals of the same Component.
 
     TCCAA---CTCTCTGTGGTTCCGGTTGCAT*
     TCC-AGGTCTCTCTGTGGTTCC----GCATGGT*
@@ -68,22 +73,26 @@ Schematic Layout for Graph Genomes. Top: The Five aligned sequences that were us
     TCC-AGGTCTCTCTGAGGTTCC----GTAT*
     TCC-AGGTCTCTCTGTGGTTCCGG-TGTAT*
 
+![](images/image4.png)
+
+Schematic Layout for Graph Genomes. 
+
+Top: The Five aligned sequences that were used to generate the Graph with color coded components. Bottom: Schematic showing all information available inside of a graph genome: SNPs, indels, structural rearrangements, and copy number variation. The last row of GGTT is colored more darkly because of the two traversals of the same Component.
+
 ![](images/image11.png)
-
-Schematic Layout for Graph Genomes. Top: The Five aligned sequences that were used to generate the Graph with color coded components. Bottom: Schematic showing all information available inside of a graph genome: SNPs, indels, structural rearrangements, and copy number variation. The last row of GGTT is colored more darkly because of the two traversals of the same Component.
-
-![](images/image5.png)
 
 
 Figure: A) Five example sequences in a multiple sequence alignment. Similar sequences have been colored by hand to indicate rearrangements not shown in a multiple sequence alignment. B) A Preview of a Pangenome Schematic showing all the same variation but including the transpositions and duplications.  SNPs, duplications, and rearrangements in five individuals. Every component reads from left to right; only follow each Link once.  
-Inversion
+
+### Inversion
+
 Inversions are shown as an entire component row colored in red for specific individuals. Inversions still use Arrival and Departure columns the same but their sequence is interpreted as the reverse complement of the listed pangenome sequence. The visualization does not pick which strand to present a set of nodes, but graph construction should place the majority of individuals on the plus strand.
 
-AGTA -----------TAG-CTACG-TAGCAT T-AG AATTA*
-ACTA T-ATT T-AG ATGCTA-CGTAG-CTA*
-AGTA -----------TAG-CTACG-TAGCAT TTAG AATTA*
-ACTA T-ATT T-AG ATGCTA-CGTAG-CTA*
-AGTA -----------TA-ACTAC-ATAGCAT TTAG AATTA*
+    AGTA -----------TAG-CTACG-TAGCAT T-AG AATTA*
+    ACTA T-ATT T-AG ATGCTA-CGTAG-CTA*
+    AGTA -----------TAG-CTACG-TAGCAT TTAG AATTA*
+    ACTA T-ATT T-AG ATGCTA-CGTAG-CTA*
+    AGTA -----------TA-ACTAC-ATAGCAT TTAG AATTA*
 
 ![](images/image7.png)
 
