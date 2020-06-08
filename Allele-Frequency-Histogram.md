@@ -8,6 +8,6 @@ represents how many paths the edge has.
 
 ![](images/image24.png)
 
-Figure: Allele Histogram on real data from B1phi1 Viral pangenome
+**Figure:** *Allele Histogram from B1phi1 Viral pangenome.*
 
 ### [Next: Bin Size as Zoom Level](Bin-Size)

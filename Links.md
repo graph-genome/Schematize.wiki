@@ -1,4 +1,4 @@
-### Links to join Components
+## Links for Rearrangements
 
 The Matrix is incapable of depicting nonlinear structural rearrangements. We
 therefore break the matrix up into blocks, called Components, where the ends of
@@ -27,15 +27,13 @@ show multiple structural rearrangements at the same break point. The rule for
 reading multiple Links is that each individual will only follow each Link at
 most once.
 
-![](images/image27.png)
+![](images/image3.png)
 
 
-Structure Variant Only View: Each box is one Component.
-
-Adjacent Components are connected by black Links. Alternative Links are
+**Show Rearrangements Only view:** *Each box is one Component. Adjacent Components are connected by black Links. Alternative Links are
 structural variants shown in various colors. Links can be decorated with an
 allele frequency based on the number of individuals that share the structural
-variant.
+variant.*
 
 The Matrix containing sequence can be hidden using “Show Rearrangements Only”
 view, in which sequence information is hidden in favor of showing the frequency
@@ -43,52 +41,30 @@ of different structural variants within the pangenome. The browser has two
 affordances for following a particular individual.
 
 The user can hover over an
-individual to highlight the entire path of that individual. Links show non-
-linear connections between two components. Sometimes the end of the Link
+individual to highlight the entire path of that individual. Links show non-linear 
+connections between two components. Sometimes the end of the Link
 corresponds to a component outside the viewport. Clicking on a Link can be used
 to jump the genome browser to the other side of the Link when the corresponding
 Component is outside the viewport.
 
-    TCCAA---CTCTCTGTGGTTCCGGTTGCTAT*
-    TCCAAGGTCTCTCTGTGGTTCC----GCTAT*
-    TCCAA---CTCTCTGGGGTTCCGG-TGCTAT*
-    TCCAAGGTCTCTCTGAGGTTCC----GCTAT*
-    TCCAAGGTCTCTCTGTGGTTCCGG-TGCTAT*
-
+![](images/Sequence1.png)
 ![](images/image4.png)
 
-Schematic Layout for Graph Genomes.
-
-Top: The Five aligned sequences that were used to generate the Graph with color
+**Figure: Schematic Layout for Graph Genomes**. *Top: The Five aligned sequences that were used to generate the Graph with color
 coded components. Bottom: Schematic showing all information available inside of
 a graph genome: SNPs, indels, structural rearrangements, and copy number
 variation. The last row of GGTT is colored more darkly because of the two
-traversals of the same Component.
+traversals of the same Component.*
 
-    TCCAA---CTCTCTGTGGTTCCGGTTGCAT*
-    TCC-AGGTCTCTCTGTGGTTCC----GCATGGT*
-    TCCAA---CTCTCTGGGGTTCCGG-TGTATGGT*
-    TCC-AGGTCTCTCTGAGGTTCC----GTAT*
-    TCC-AGGTCTCTCTGTGGTTCCGG-TGTAT*
 
-![](images/image4.png)
-
-Schematic Layout for Graph Genomes.
-
-Top: The Five aligned sequences that were used to generate the Graph with color
-coded components. Bottom: Schematic showing all information available inside of
-a graph genome: SNPs, indels, structural rearrangements, and copy number
-variation. The last row of GGTT is colored more darkly because of the two
-traversals of the same Component.
-
+![](images/Sequence2.png)
 ![](images/image11.png)
 
 
-Figure: A) Five example sequences in a multiple sequence alignment. Similar
+**Figure:** *A) Five example sequences in a multiple sequence alignment. Similar
 sequences have been colored by hand to indicate rearrangements not shown in a
 multiple sequence alignment. B) A Preview of a Pangenome Schematic showing all
 the same variation but including the transpositions and duplications.  SNPs,
-duplications, and rearrangements in five individuals. Every component reads from
-left to right; only follow each Link once.
+duplications, and rearrangements in five individuals.* **Every component reads from left to right; only follow each Link once.** 
 
 ### [Next: Inversions](Inversions)
