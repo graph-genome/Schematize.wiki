@@ -4,9 +4,20 @@ Welcome to Pantograph Genome Browser.
 
 ## Quick Start
 
-If you already have familiarity with graph genomes
+If you already have familiarity with graph genomes, there’s just 6 things you need to know to interpret a Pantograph visualization. If there are unfamiliar terms, keep reading for a more detailed explanation. 
+
+1. The graph nodes containing sequence are sorted left to right in their rough linear order. Alternative nodes are placed in their genomic context.
+2. Deletions / insertions appear as columns with blank cells in most individuals.
+3. SNPs appear as a mostly blank column where individuals with the SNP have a cell filled in for the alternative allele.
+4. Pantograph identifies co-linear syntenic regions and encapsulates them in Components. 
+5. Linear Components are connected by non-linear Links. These are edges representing inversions or translocations. This visualization technique allows Pantograph to treat all individuals who share a rearrangement as a single “variant” called a Link Column which contain colored cells indicating presence or absence of the rearrangement in an individual.
+6. You can zoom out by increasing “bin width”: the number of ‘adjacent’ nucleotides binned together in the pangenome. This tends to lump SNPs with their surrounding sequence while preserving large deletions. Bin widths of kilobases will show you only the large scale rearrangements of the pangenome.
+
+
+## Introduction
 
 This tool was designed to overcome several limitations of existing techniques in order to communicate more information about the biological reality of genetic diversity.  Pantograph’s main goals are 1) Show any combination of genome rearrangements between individuals 2) show all sequence diversity in a reference-free global view. The left to right x-axis of the browser is not a single reference genome nucleotide position, but instead a pangenome union of all genetic diversity within the species. You’ll be able to see the sequences of specific individuals placed in the larger context of total genetic diversity.  At the end of this tutorial you should be able to browse a pangenome and translate what you see into biological insights.
+
 
 ## An Introduction to Pangenome Graphs
 
@@ -24,13 +35,12 @@ The Matrix is incapable of depicting nonlinear structural rearrangements. We the
 
 In order to clearly show which Link applies to which individual, we introduce “Departure” and “Arrival” columns at the end of each Component. Links are drawn with an arrow point on the Arrivals side, and presence / absence of that particular Link is shown in the Link Column below for each individual. There can be more than one Departure or Arrival Column at the edges of one component, to show multiple structural rearrangements at the same break point. The rule for reading multiple Links is that each individual will only follow each Link at most once.
 
-
-
-
 Structure Variant Only View: Each box is one Component. Adjacent Components are connected by black Links. Alternative Links are structural variants shown in various colors. Links can be decorated with an allele frequency based on the number of individuals that share the structural variant.
 
 The Matrix containing sequence can be hidden using “Show Rearrangements Only” view, in which sequence information is hidden in favor of showing the frequency of different structural variants within the pangenome. The browser has two affordances for following a particular individual. The user can hover over an individual to highlight the entire path of that individual. Links show non-linear connections between two components. Sometimes the end of the Link corresponds to a component outside the viewport. Clicking on a Link can be used to jump the genome browser to the other side of the Link when the corresponding Component is outside the viewport. 
 
+
+![](images/image5.png)
 
 TCCAA---CTCTCTGTGGTTCCGGTTGCTAT*
 TCCAAGGTCTCTCTGTGGTTCC----GCTAT*
