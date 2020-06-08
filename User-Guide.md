@@ -3,6 +3,7 @@
 Welcome to Pantograph Genome Browser.  
 
 ## Quick Start
+
 If you already have familiarity with graph genomes
 
 This tool was designed to overcome several limitations of existing techniques in order to communicate more information about the biological reality of genetic diversity.  Pantograph’s main goals are 1) Show any combination of genome rearrangements between individuals 2) show all sequence diversity in a reference-free global view. The left to right x-axis of the browser is not a single reference genome nucleotide position, but instead a pangenome union of all genetic diversity within the species. You’ll be able to see the sequences of specific individuals placed in the larger context of total genetic diversity.  At the end of this tutorial you should be able to browse a pangenome and translate what you see into biological insights.
@@ -18,6 +19,7 @@ In a Pangenome Matrix (Matrix), each variant has its own column and is shown as 
 
 
 ### Links to join Components 
+
 The Matrix is incapable of depicting nonlinear structural rearrangements. We therefore break the matrix up into blocks, called Components, where the ends of each Component correspond to the break-points for inversions and translocations in the genome.  We use colored lines to show structural variations present in the pangenome. These join different components in different ways for each individual. We call these lines “Links”. A Link is an alternative Edge representing a structural rearrangement that shows the order of matrix components in each individual. (Graph Genomes use edges for every kind of variant. Our Component Segmentation software identifies the rare few Edges that are nonlinear rearrangements and groups individuals sharing the same structural rearrangement (https://github.com/graph-genome/component_segmentation). If rearrangements are rare, one Component can contain thousands of Graph Genome Nodes.)
 
 In order to clearly show which Link applies to which individual, we introduce “Departure” and “Arrival” columns at the end of each Component. Links are drawn with an arrow point on the Arrivals side, and presence / absence of that particular Link is shown in the Link Column below for each individual. There can be more than one Departure or Arrival Column at the edges of one component, to show multiple structural rearrangements at the same break point. The rule for reading multiple Links is that each individual will only follow each Link at most once.
