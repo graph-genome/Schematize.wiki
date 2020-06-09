@@ -26,6 +26,9 @@ translate what you see into biological insights.
 
 ![](images/image5.png)
 
+Graph sorting imposes a single linear coordinate system on the whole graph by determining an order to list Nodes. This is extremely useful for implementation and navigation. The global coordinates do not exactly match a reference genome or any other genome. There is a separate method to convert Path coordinates to global coordinates elsewhere. Thankfully, the graph genome is already mostly linear. From an evolutionary standpoint, we start with a single individual with a linear genome. Deletions, Insertions and SNPs add more columns to the matrix, but it is still collinear (syntenic). Inversions and translocations introduce the first truly non-linear variation.
+
+Finding an ideal sort is a tricky problem addressed by odgi sort. The goal is to place all syntenic variant Nodes next to each other, then the rare few Links will bridge long distances across the pangenome to describe the unique ordering of each individual genome. A bad sort results in too many links and chromosomes scrambled together.
 
 ### Pangenome Matrix depiction of Single Nucleotide Variants
 
