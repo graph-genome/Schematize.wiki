@@ -17,8 +17,8 @@ between samples on Pangenome Sequence.
 
 ![](images/image19.png)
 
-Very preliminary results on an attempted alignment between SARS and SARS-CoV2.
+**Figure:** *Very preliminary results on an attempted alignment between SARS and SARS-CoV2.
 Dark grey cells represent sequences present at a locus for an individual. The
 upper right and lower left separation indicates very little overlap between the
 two types of coronavirus. The first component with a bright green Arrival Link
-is shared between all SARS-ExoN1 and some SARS-CoV2 strains.
+is shared between all SARS-ExoN1 and some SARS-CoV2 strains.*
