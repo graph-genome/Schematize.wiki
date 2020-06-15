@@ -33,8 +33,9 @@ or absence of the rearrangement in an individual.
 nucleotides binned together in the pangenome. This tends to lump SNPs with their
 surrounding sequence while preserving large deletions. Bin widths of kilobases
 will show you only the large scale rearrangements of the pangenome.
-
 ![](images/image4.png)
+### Browse [Public Sequence Resource Data](https://workbench.lugli.arvadosapi.com/projects/lugli-j7d0g-825x3r5vcs41dus)
+If you want to skip everything else, just go to [[Visualization of Public Sequence Resource Data|SARS-Examples#visualization-of-public-sequence-resource-data]] to take a look at a graphical pangenome of COVID-19 data.
 
 ### [Next: Introduction](Introduction)
 
